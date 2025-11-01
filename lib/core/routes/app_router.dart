@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:news_app/core/modules/pages/splash_view.dart';
 import 'package:news_app/core/routes/page_routes_name.dart';
+import 'package:news_app/modules/home/views/home_view.dart';
+import 'package:news_app/modules/splash/splash_view.dart';
 
-import '../modules/home/pages/home_view.dart';
 
 
 abstract class AppRouter {
