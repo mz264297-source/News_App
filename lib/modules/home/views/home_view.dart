@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:news_app/core/modules/home/pages/articles_List_View.dart';
-import 'package:news_app/core/modules/home/pages/custom_drawer_view.dart';
-import 'package:news_app/core/modules/home/widgets/category_item.dart';
 import 'package:news_app/gen/assets.gen.dart';
 import 'package:news_app/main.dart';
 import 'package:news_app/models/category_data.dart';
+import 'package:news_app/modules/home/views/articles_List_View.dart';
+import 'package:news_app/modules/home/views/custom_drawer_view.dart';
+import 'package:news_app/modules/home/widgets/category_item.dart';
 
 class HomeView extends StatefulWidget {
   const HomeView({super.key});
